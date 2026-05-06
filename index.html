@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЗдравГид • Помощь с первого шага</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">ЗдравГид</div>
+      <nav>
+        <a href="#chat">Чат с ассистентом</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Поможем разобраться с самочувствием<br>и подскажем, куда обратиться</h1>
+      <p class="slogan">Ты не один. Быстро, понятно и с заботой.</p>
+      <a href="#chat" class="btn-primary">Начать разговор →</a>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="container">
+      <p>Не заменяет врача • Только ориентировочная помощь</p>
+    </div>
+  </div>
+
+  <section id="chat" class="chat-section">
+    <div class="container">
+<div class="api-keys">
+  <div class="container">
+    <p class="api-title">API Ключи <span>(сохраняются только в вашем браузере)</span></p>
+    
+    <div class="keys-container">
+      <div class="key-group">
+        <label>Groq:</label>
+        <input type="password" id="groqKey" placeholder="gsk_xxxxxxxxxxxxxxxxxxxx">
+      </div>
+      <div class="key-group">
+        <label>Yandex:</label>
+        <input type="password" id="yandexKey" placeholder="ваш_яндекс_ключ">
+      </div>
+      <button onclick="saveKeys()" class="save-btn">Сохранить ключи</button>
+    </div>
+    
+    <small class="note">Ключи хранятся только у вас в браузере</small>
+  </div>
+</div>
+      <div class="chat-header">
+        <h2>Медицинский навигатор</h2>
+        <p>Опишите симптомы — подскажу, куда можно обратиться</p>
+      </div>
+      
+      <div class="chat-box" id="chatBox">
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <div class="input-area">
+        <input type="text" id="userInput" placeholder="Опишите симптомы...">
+        <button onclick="sendMessage()">Отправить</button>
+      </div>
+
+      <div class="disclaimer">
+        Это не замена врачу. При серьёзных симптомах обращайтесь за профессиональной помощью.
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
